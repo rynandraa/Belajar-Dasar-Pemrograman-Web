@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sayang - Recycled Design Lab. Transforming plastic waste into beautiful, sustainable products.">
+    <meta name="keywords" content="recycled plastic, sustainable design, eco-friendly, Bali, furniture, custom products">
+    <meta name="author" content="Ryan Andrayadi Kusyanto">
+    <title>Sayang - Recycled Design Lab</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                Sayang
+                <span>RECYCLED DESIGN LAB</span>
+            </div>
+            <nav>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="navMenu">
+                    <li><a href="#home" onclick="closeMenu()">Home</a></li>
+                    <li><a href="#about" onclick="closeMenu()">About</a></li>
+                    <li><a href="#products" onclick="closeMenu()">Products</a></li>
+                    <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+                    <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+                    <li><a href="https://www.dicoding.com/users/rynandraa/academies" target="_blank" rel="noopener noreferrer">Dicoding Profile</a></li>
+                </ul>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="content">
+            <!-- Hero Section -->
+            <section id="home" class="hero">
+                <div class="hero-content">
+                    <h1>Transforming Waste into Art</h1>
+                    <p>Sustainable design solutions from recycled plastic materials</p>
+                    <a href="#products" class="cta-button">Explore Products</a>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <article id="about">
+                <h2>Our Story</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p><span class="highlight">Sayang</span> was born from a deep care for the planet and a passion for impactful design.</p>
+                        
+                        <p>In Indonesian, "<span class="highlight">sayang</span>" carries dual meanings:</p>
+                        <ul style="margin: 1rem 0 1rem 2rem;">
+                            <li><strong>Love</strong> - reflecting our deep affection for Mother Earth and our commitment to its future.</li>
+                            <li>A reflection of our cultural value behind "<span class="highlight">sayang dibuang</span>" - when we recognize something too precious to be wasted.</li>
+                        </ul>
+                        
+                        <p>We began as part of our sister company, <strong>Wedoo</strong>, which develops waste management machinery to support a circular economy. While Wedoo builds the tools, Sayang shows how they can be used - by transforming waste into everyday products and meaningful learning experiences.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="assets/images/recycled-concept.png" alt="Recycled Materials Concept">
+                    </div>
+                </div>
+            </article>
+
+            <!-- Products Section -->
+            <article id="products">
+                <h2>Products & Services</h2>
+                <p>We transform recycled plastic waste into beautiful, functional products for various applications.</p>
+                
+                <div class="products-grid">
+                    <div class="product-card" onclick="showModal('Recycled Plastic Board', 'High-quality boards made from 100% recycled plastic. Available in various sizes and colors. Perfect for furniture, signage, and construction.')">
+                        <h3>🎨 Plastic Boards</h3>
+                        <p>100% recycled plastic boards in various sizes and custom colors</p>
+                        <div class="color-samples">
+                            <div class="color-sample" style="background: linear-gradient(45deg, #fff, #3498db, #e74c3c);"></div>
+                            <div class="color-sample" style="background: linear-gradient(45deg, #000, #fff);"></div>
+                            <div class="color-sample" style="background: linear-gradient(45deg, #2ecc71, #f39c12);"></div>
+                            <div class="color-sample" style="background: linear-gradient(45deg, #9b59b6, #e67e22);"></div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" onclick="showModal('Custom Furniture', 'Eco-friendly furniture designed and crafted from recycled plastic. Durable, weather-resistant, and unique designs for your space.')">
+                        <h3>🪑 Custom Furniture</h3>
+                        <p>Hotel amenities, residential and commercial furniture</p>
+                    </div>
+
+                    <div class="product-card" onclick="showModal('CNC Services', 'Professional CNC machine cutting and custom product manufacturing. Bring your design to life with precision craftsmanship.')">
+                        <h3>⚙️ CNC Services</h3>
+                        <p>Custom signage, placards, keychains, and more</p>
+                    </div>
+
+                    <div class="product-card" onclick="showModal('Workshops & Tours', 'Educational experiences about recycling and sustainability. Learn how to transform plastic waste into valuable products.')">
+                        <h3>🎓 Workshops & Tours</h3>
+                        <p>Educational programs and factory tours</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Projects Gallery -->
+            <article id="projects">
+                <h2>Past Projects</h2>
+                <p>Explore our portfolio of sustainable design solutions</p>
+
+                <div class="projects-filter">
+                    <button class="filter-btn active" onclick="filterProjects('all')">All Projects</button>
+                    <button class="filter-btn" onclick="filterProjects('furniture')">Furniture</button>
+                    <button class="filter-btn" onclick="filterProjects('signage')">Signage</button>
+                    <button class="filter-btn" onclick="filterProjects('custom')">Custom Items</button>
+                </div>
+
+                <div class="gallery" id="projectGallery">
+                    <div class="gallery-item" data-category="furniture">
+                        <img src="assets/images/project-kitchen.png" alt="Kitchen Furniture">
+                        <div class="gallery-overlay">
+                            <h4>Kitchen Furniture</h4>
+                            <p>Sustainable kitchen island with recycled plastic countertop</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="furniture">
+                        <img src="assets/images/project-stools.png" alt="Outdoor Stools">
+                        <div class="gallery-overlay">
+                            <h4>Outdoor Stools</h4>
+                            <p>Weather-resistant garden furniture</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="signage">
+                        <img src="assets/images/project-signage.png" alt="Custom Signage">
+                        <div class="gallery-overlay">
+                            <h4>Custom Signage</h4>
+                            <p>CNC-cut business signage from recycled materials</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="custom">
+                        <img src="assets/images/project-keychains.png" alt="Custom Keychains">
+                        <div class="gallery-overlay">
+                            <h4>Custom Keychains</h4>
+                            <p>Personalized keychains for corporate gifts</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="furniture">
+                        <img src="assets/images/project-hotel.png" alt="Hotel Amenities">
+                        <div class="gallery-overlay">
+                            <h4>Hotel Amenities</h4>
+                            <p>Sustainable hotel furniture and fixtures</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="custom">
+                        <img src="assets/images/project-placards.png" alt="Promotional Placards">
+                        <div class="gallery-overlay">
+                            <h4>Promotional Placards</h4>
+                            <p>Custom promotional materials for events</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <!-- Sidebar -->
+        <aside>
+            <!-- Developer Profile Card -->
+            <div class="sidebar-card profile-section">
+                <img src="assets/images/profile.png" alt="Ryan Andrayadi Kusyanto" class="profile-image">
+                <h3>Ryan Andrayadi Kusyanto</h3>
+                <p class="role">Web Developer</p>
+                <p>Creator of this website as part of Dicoding Final Submission</p>
+                
+                <div class="social-buttons">
+                    <a href="https://github.com/rynandraa" target="_blank" class="social-btn github-btn" title="GitHub">
+                        <img src="assets/icons/github.svg" alt="GitHub Icon" width="24" height="24">
+                    </a>
+                    <a href="https://linkedin.com/in/ryanandra" target="_blank" class="social-btn linkedin-btn" title="LinkedIn">
+                        <img src="assets/icons/linkedin.svg" alt="LinkedIn Icon" width="24" height="24">
+                    </a>
+                    <a href="https://www.dicoding.com/users/rynandraa/academies" target="_blank" class="social-btn dicoding-btn" title="Dicoding Profile">
+                        <img src="assets/images/dicoding-logo.png" alt="Dicoding Logo">
+                    </a>
+                </div>
+            </div>
+
+            <!-- Fun Fact Counter -->
+            <div class="fun-fact">
+                <h4>🌍 Plastic Recycled</h4>
+                <div class="counter" id="plasticCounter">0</div>
+                <p>tons of plastic saved from landfills</p>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Contact Section -->
+    <section id="contact" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem 4rem;">
+        <article>
+            <h2>Get In Touch</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 style="color: var(--secondary); margin-bottom: 1rem;">Visit Our Studio</h3>
+                    <p><strong>Address:</strong><br>Jl. Raya Sakah No. 73, Sukawati, Gianyar, Bali</p>
+                    <p style="margin-top: 1rem;"><strong>Operating Hours:</strong></p>
+                    <ul style="margin: 0.5rem 0 0 2rem;">
+                        <li>Monday - Friday: 10:00 - 17:00</li>
+                        <li>Saturday: 10:00 - 14:00</li>
+                        <li>Sunday: Closed</li>
+                    </ul>
+                    <p style="margin-top: 1.5rem;"><strong>Contact:</strong></p>
+                    <ul style="margin: 0.5rem 0 0 2rem;">
+                        <li>Phone: <a href="https://wa.me/6285811067099" target="_blank" style="color: var(--secondary);">+628 588 088 8800</a></li>
+                        <li>Website: <a href="https://sayang.earth/recycled-products/" target="_blank" style="color: var(--secondary);">sayang.earth</a></li>
+                        <li>Instagram: <a href="https://instagram.com/sayang.earth" target="_blank" style="color: var(--secondary);">@sayang.earth</a></li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="assets/images/visit-us.png" alt="Visit Our Workshop">
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Sayang</h3>
+                <p>Transforming plastic waste into beautiful, sustainable products for a better tomorrow.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/sayang.earth" target="_blank" aria-label="Instagram">
+                        <img src="/assets/icons/instagram.svg" alt="Instagram Icon" width="20" height="20">
+                    </a>
+                    <a href="https://sayang.earth" target="_blank" aria-label="Website">
+                        <img src="/assets/icons/websites.svg" alt="Website Icon" width="20" height="20">
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="https://sayang.earth/recycled-products/" target="_blank">Shop Online</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#products">Custom Furniture</a></li>
+                    <li><a href="#products">CNC Services</a></li>
+                    <li><a href="#products">Workshops</a></li>
+                    <li><a href="#products">Factory Tours</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li>Jl. Raya Sakah No. 73</li>
+                    <li>Sukawati, Gianyar, Bali</li>
+                    <li>Phone: +628 588 088 8800</li>
+                    <li>Email: info@sayang.earth</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Sayang - Recycled Design Lab. All rights reserved. | Powered by Wedoo</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem;">Website created by <a href="https://www.dicoding.com/users/rynandraa/academies" target="_blank" style="color: var(--accent);">Ryan Andrayadi Kusyanto</a> for Dicoding Final Submission</p>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
